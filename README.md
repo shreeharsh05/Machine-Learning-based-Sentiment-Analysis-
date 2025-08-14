@@ -1,33 +1,51 @@
-# Amazon-Alexa-Reviews
+# Machine Learning-based Sentiment Analysis
 
-## Watch Video: https://www.youtube.com/watch?v=6A2w-KYG4Ko
+This project implements a **sentiment analysis system** using **machine learning** to classify text data (such as tweets, reviews, or comments) into positive, negative, or neutral sentiments. It includes **data preprocessing, model training, and a Flask-based web interface** for real-time predictions.
 
-## HOW TO RUN
+## 📌 Features
+- **Data Preprocessing**: Cleans and tokenizes raw text data.
+- **Exploratory Data Analysis**: Insights into dataset structure and sentiment distribution.
+- **Machine Learning Models**: Trains and evaluates different ML algorithms for sentiment classification.
+- **Web Application**: Flask-based UI where users can input text and get instant sentiment predictions.
+- **Model Persistence**: Stores trained models for fast and reusable predictions.
 
-Step 1: Clone the repository
-```
-git clone https://github.com/Surbhit01/Amazon-Alexa-Reviews.git
-```
+## 📂 Project Structure
 
-Step 2: Open the cloned repository and create a conda environment. Activate the new environment
-```
-conda create -n amazonreview python=3.10
-```
-```
-conda activate amazonreview
-```
+Sentiment-Analysis/
+│── api.py # Backend API for predictions
+│── main.py # Flask application entry point
+│── Data/ # Dataset files
+│── Models/ # Saved ML models
+│── sentiminet_analysis/ # Core preprocessing and ML scripts
+│── static/ # CSS, JS, and static assets for UI
+│── templates/ # HTML templates for web app
+│── requirements.txt # Python dependencies
+│── Data Exploration & Modelling.ipynb # Jupyter notebook for EDA and model training
+│── README.md # Project documentation
 
-Step 3: Install the requirements file
-```
-pip install -r requirements.txt
-```
 
-Step 4: Run the app
-```
-flask --app api.py run
-```
+## 🚀 Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/Machine-Learning-based-Sentiment-Analysis.git
+   cd Machine-Learning-based-Sentiment-Analysis
 
-Step 5: The app will run on port 5000. 
-```
-localhost:5000
-```
+##🧠 Machine Learning Pipeline
+
+Text Cleaning: Lowercasing, removing punctuation, and stopwords.
+
+Tokenization: Splitting text into words.
+
+Feature Extraction: TF-IDF Vectorization.
+
+Model Training: Logistic Regression, Naive Bayes, or other classifiers.
+
+Evaluation: Accuracy, Precision, Recall, and F1-Score.
+
+##📜 License
+
+This project is licensed under the MIT License.
+
+
+
+
